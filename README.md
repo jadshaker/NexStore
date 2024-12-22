@@ -4,7 +4,7 @@ This repository contains the detailed design and documentation for the **NexStor
 
 ## Overview
 
-The **NexStore Database** is a comprehensive solution for managing data in a retail environment. It models various aspects of the store, including products, employees, customers, orders, and more. The database supports key features like coupon management, product reviews, and delivery tracking.
+The **NexStore Database** is a comprehensive solution for managing data in a retail environment. It models various aspects of the store, including products, employees, customers, orders, and more. The database supports key features like coupon management, product reviews, and delivery tracking. Check out the [NexStore Database Report](./NexStore-database-report.pdf) for more details.
 
 ## Setup the environment
 
